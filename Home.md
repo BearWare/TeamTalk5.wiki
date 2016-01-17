@@ -12,10 +12,15 @@ To see the latest translation files please switch to the branch called [new_tran
 
 I haven't found a way to automatically generate new text items into the files Main.strings and Localizable.strings. So for now I use the tool called [Localization Suite](http://www.loc-suite.org) to manually generate the new translation files. Localization Suite has the unfortunate effect that it cannot recognise if a text item is translated the same in English and your own language. If a text item is the same in English and your own language then I suggest either duplicating the text manually or simply delete the item.
 
-## Translate qtTeamTalk
+## Translating TeamTalkAndroid
+
+Open the "res" folder of the [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/new_translations/TeamTalkAndroid/res). Each language here is located in a folder called "values" followed by language ID, e.g. "values-ru" for Russian. In the language folder you'll find a file called strings.xml which contains the text items which need to be translated. The reference translating for each new language is located in the "values" folder and contains the English names for each text item.
+
+## Translating qtTeamTalk
 
 Please checkout this [tutorial](http://bearware.dk/?page_id=362).
 
-## Translate TeamTalkClassic
+## Translating TeamTalkClassic
 
 Please checkout this [tutorial](http://bearware.dk/?page_id=367).
+
