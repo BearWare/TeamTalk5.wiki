@@ -4,7 +4,7 @@ In order to translate TeamTalk to your language please request to become member 
 
 ## Translating iTeamTalk
 
-To see the latest translation files please switch to the branch called [new_translations](https://github.com/BearWare/TeamTalk5/tree/new_translations) and look into the [iTeamTalk project files](https://github.com/BearWare/TeamTalk5/tree/new_translations/iTeamTalk/iTeamTalk). In this folder each language has a prefix with the language id followed by ".lproj", e.g. ru.lproj for Russian. If you look inside a language folder you'll find Main.strings and Localizable.strings which contains the text items which need to be translated. The items that are not yet translated contain an empty string. Here's an example:
+To see the latest translation files please look in to the [iTeamTalk project files](https://github.com/BearWare/TeamTalk5/tree/master/iTeamTalk/iTeamTalk). In this folder each language has a prefix with the language id followed by ".lproj", e.g. ru.lproj for Russian. If you look inside a language folder you'll find Main.strings and Localizable.strings which contains the text items which need to be translated. The items that are not yet translated contain an empty string. Here's an example:
 ```
 // preferences
 "Announce user joining channel" = "";
