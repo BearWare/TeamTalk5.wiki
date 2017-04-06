@@ -12,7 +12,7 @@ To see the latest translation files look in to the [iTeamTalk project files](htt
 
 ## Translating TeamTalkAndroid
 
-Open the "res" folder of the [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/new_translations/TeamTalkAndroid/res). Each language here is located in a folder called "values" followed by language ID, e.g. "values-ru" for Russian. In the language folder you'll find a file called strings.xml which contains the text items which need to be translated. The reference translating for each new language is located in the "values" folder and contains the English names for each text item.
+Open the "res" folder of the [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/master/TeamTalkAndroid/res). Each language here is located in a folder called "values" followed by language ID, e.g. "values-ru" for Russian. In the language folder you'll find a file called strings.xml which contains the text items which need to be translated. The reference translating for each new language is located in the "values" folder and contains the English names for each text item.
 
 ## Translating qtTeamTalk
 
