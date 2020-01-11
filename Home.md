@@ -4,7 +4,7 @@ In order to translate TeamTalk to your language please request to become member 
 
 ## Translating iTeamTalk
 
-To see the latest translation files look in to the [iTeamTalk project files](https://github.com/BearWare/TeamTalk5/tree/master/Client/iTeamTalk/iTeamTalk). In this folder each language has a prefix with the language id followed by ".lproj", e.g. ru.lproj for Russian. If you look inside a language folder you'll find Main.strings and Localizable.strings which contains the text items which need to be translated. The items that are not yet translated contain the original English sentence. Here's an example:
+To see the latest translation files look in to the [iTeamTalk project files](https://github.com/BearWare/TeamTalk5/tree/master/Client/iTeamTalk/iTeamTalk). In this folder each language has a prefix with the language id followed by ".lproj", e.g. ru.lproj for Russian. If you look inside a language folder you'll find [Main.strings](https://github.com/BearWare/TeamTalk5/blob/master/Client/iTeamTalk/iTeamTalk/en.lproj/Main.strings) and [Localizable.strings](https://github.com/BearWare/TeamTalk5/blob/master/Client/iTeamTalk/iTeamTalk/en.lproj/Localizable.strings) which contains the text items which need to be translated. The items that are not yet translated contain the original English sentence. Here's an example:
 ```
 /* server entry */
 "Host address" = "Host address";
