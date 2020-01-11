@@ -1,6 +1,6 @@
 # Translate TeamTalk
 
-In order to translate TeamTalk to your language please request to become member of @BearWare/translators.
+In order to translate TeamTalk to your language please request to become member of [@BearWare/translators](https://github.com/orgs/BearWare/teams/translators).
 
 ## Translating iTeamTalk
 
