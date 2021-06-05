@@ -1,3 +1,16 @@
+Here's a couple of guides on how to contribute to the TeamTalk project:
+
+* [TeamTalk BETA Testing](#teamtalk-beta-testing)
+* [Translate TeamTalk](#translate-teamtalk)
+
+# TeamTalk BETA Testing
+
+Sign up for beta testing TeamTalk for iPhone and iPad [here](https://testflight.apple.com/join/ZPILmexZ).
+
+Sign up for beta testing TeamTalk for Android [here](https://play.google.com/apps/testing/dk.bearware.gui).
+
+Download latest TeamTalk beta releases for Windows, macOS and Ubuntu [here](http://bearware.dk/beta).
+
 # Translate TeamTalk
 
 In order to translate TeamTalk to your language please request to become member of [@BearWare/translators](https://github.com/orgs/BearWare/teams/translators).
