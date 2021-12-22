@@ -12,6 +12,8 @@ To see the latest translation files look in to the [iTeamTalk project files](htt
 
 Open the "res" folder of the [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/master/Client/TeamTalkAndroid/src/main/res). Each language here is located in a folder called "values" followed by language ID, e.g. [`values-ru`](https://github.com/BearWare/TeamTalk5/tree/master/Client/TeamTalkAndroid/src/main/res/values-ru) for Russian. In the [`values`](https://github.com/BearWare/TeamTalk5/blob/master/Client/TeamTalkAndroid/src/main/res/values) folder you'll find a file called [strings.xml](https://github.com/BearWare/TeamTalk5/blob/master/Client/TeamTalkAndroid/src/main/res/values/strings.xml) which contains the text items which need to be translated. The reference translating for each new language is located in the "values" folder and contains the English names for each text item.
 
+The simplest way to translate TeamTalk for Android is to [download Android Studio](https://developer.android.com/studio) and use its built-in translation editor. First open [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/master/Client/TeamTalkAndroid) in Android Studio. Afterwards follow [this guide](https://phrase.com/blog/posts/android-how-to-translate-apps-in-android-studio/) on how to use the translation editor in Android Studio.
+
 ## Translating qtTeamTalk for macOS/Windows/Linux
 
 Please checkout this [tutorial](http://bearware.dk/?page_id=362).
