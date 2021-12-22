@@ -1,5 +1,3 @@
-# TeamTalk BETA Testing
-
 Sign up for beta testing TeamTalk for iPhone and iPad [here](https://testflight.apple.com/join/ZPILmexZ).
 
 Sign up for beta testing TeamTalk for Android [here](https://play.google.com/apps/testing/dk.bearware.gui).
