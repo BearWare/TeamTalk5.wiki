@@ -18,6 +18,4 @@ The simplest way to translate TeamTalk for Android is to [download Android Studi
 
 Please checkout this [tutorial](http://bearware.dk/?page_id=362).
 
-## Translating TeamTalkClassic for Windows
-
-Please checkout this [tutorial](http://bearware.dk/?page_id=367).
+The latest language files can be found [here](https://github.com/BearWare/TeamTalk5/blob/master/Client/qtTeamTalk/languages).
