@@ -14,7 +14,7 @@ Open the "res" folder of the [TeamTalkAndroid project](https://github.com/BearWa
 
 The simplest way to translate TeamTalk for Android is to [download Android Studio](https://developer.android.com/studio) and use its built-in translation editor. First open [TeamTalkAndroid project](https://github.com/BearWare/TeamTalk5/tree/master/Client/TeamTalkAndroid) in Android Studio. Afterwards follow [this guide](https://phrase.com/blog/posts/android-how-to-translate-apps-in-android-studio/) on how to use the translation editor in Android Studio.
 
-## Translating qtTeamTalk for macOS/Windows/Linux
+## Translating TeamTalk for macOS, Windows and Linux
 
 Please checkout this [tutorial](http://bearware.dk/?page_id=362).
 
